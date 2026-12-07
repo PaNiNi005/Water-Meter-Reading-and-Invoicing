@@ -7,7 +7,7 @@
   ตัวอย่างที่กรอกแล้ว: readme-example.md (ทีมสมมุติ T00 ระบบ SE LabBook)
 -->
 
-# ชื่อระบบ Development of a Mobile Artificial Intelligence System for Water Meter Reading and Invoicing
+# Development of a Mobile Artificial Intelligence System for Water Meter Reading and Invoicing
 
 คำอธิบาย 1 ประโยค: ระบบนี้ช่วยใคร ทำอะไร
 
