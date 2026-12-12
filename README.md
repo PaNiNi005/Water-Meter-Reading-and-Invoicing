@@ -65,7 +65,7 @@ sed -e "s/CHANGE_ME_APP_PASSWORD/$APP_DB_PASSWORD/" \
 | เอกสาร | ไฟล์ใน repo | ฉบับหรือสถานะ |
 |---|---|---|
 | แบบเสนอโครงงาน | [docs/srs/proposal.pdf](docs/srs/proposal.pdf) | SE02-2 |
-| SRS และ RTM | [docs/srs/](docs/srs/) | 0.3 (7 ธ.ค. 2569) ร่าง |
+| SRS และ RTM | [docs/srs/](docs/srs/) | 1.1 (12 ธ.ค. 2569) |
 | เอกสารออกแบบ | [docs/design/](docs/design/) | SDD 0.1 (8 ธ.ค. 2569) ร่าง รอทบทวนครั้งที่ 4 |
 | ฐานข้อมูล | [db/](db/) | schema v1.6 และ roles |
 | V&V Profile | [docs/vv/00-vv-profile.md](docs/vv/00-vv-profile.md) | ส่งแล้ว |
